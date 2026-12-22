@@ -21,7 +21,7 @@ const cancelButton = document.getElementById("cancelButton");
 const writeBox = document.getElementById("writeBox");
 const form = document.getElementById("form");
 const nameInput = document.getElementById("nameInput");
-const messageInput = document.getElementById("messageInput");
+const messageInput = document.getElementById("messageInput") 
 const formCancel = document.getElementById("formCancel");
  
 const readBox = document.getElementById("readBox");
